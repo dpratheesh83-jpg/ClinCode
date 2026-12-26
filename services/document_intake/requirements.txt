@@ -1,0 +1,1 @@
+# stdlib only (psycopg/minio adapters are deployment wiring; see docs/architecture.md)

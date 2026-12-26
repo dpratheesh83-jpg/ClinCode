@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clincode"
+version = "0.4.0"
+description = "Clinical documentation & medical coding automation: evidence-backed spans -> ICD-10-CM suggestions -> deterministic validation for coder review"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ClinCode contributors" }]
+# Core pipeline is stdlib-only by design (offline demo, tests, CI).
+# Deployment adapters (psycopg, qdrant-client, onnxruntime, FastAPI)
+# are optional and listed per-service in services/*/requirements.txt.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyyaml>=6"]
+db = ["psycopg[binary]>=3.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Repo root for `libs.…`, ml/src for `clincode_ml.…` — mirrors PYTHONPATH
+# used by scripts and containers, so imports behave identically everywhere.
+pythonpath = [".", "ml/src"]
+addopts = "-q"

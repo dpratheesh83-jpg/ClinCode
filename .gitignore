@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Raw notes/corpora: never commit patient text (synthetic samples under
+# data/sample_notes/ are the only tracked note text).
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+# Model artifacts are DVC/registry-tracked, not committed as loose binaries
+artifacts/*.bin
+artifacts/*.onnx
+
+.DS_Store

@@ -1,0 +1,44 @@
+{
+  "releases": [
+    {
+      "code_set_id": "ICD10CM-FY2026-DEMO",
+      "release_year": 2026,
+      "effective_from": "2024-10-01",
+      "effective_to": null,
+      "note": "Demo subset for development and tests only. Production loads the complete licensed ICD-10-CM release files (ADR-0002); never hard-code a full code list in source.",
+      "codes": [
+        {"code": "E11", "description": "Type 2 diabetes mellitus", "chapter": "Endocrine", "billable": false, "synonyms": ["diabetes mellitus", "diabetes"], "concept_type": "diagnosis"},
+        {"code": "E11.9", "description": "Type 2 diabetes mellitus without complications", "chapter": "Endocrine", "billable": true, "synonyms": ["type 2 diabetes mellitus without complications", "type 2 diabetes mellitus", "t2dm", "type ii diabetes mellitus", "type 2 diabetes"], "concept_type": "diagnosis", "excludes1": ["E11.22", "E10.9"]},
+        {"code": "E11.21", "description": "Type 2 diabetes mellitus with diabetic nephropathy", "chapter": "Endocrine", "billable": true, "synonyms": ["type 2 diabetes mellitus with diabetic nephropathy", "diabetic nephropathy"], "concept_type": "diagnosis", "excludes1": ["E10.21"]},
+        {"code": "E11.22", "description": "Type 2 diabetes mellitus with diabetic chronic kidney disease", "chapter": "Endocrine", "billable": true, "synonyms": ["type 2 diabetes mellitus with diabetic chronic kidney disease", "diabetic chronic kidney disease", "diabetes with chronic kidney disease"], "concept_type": "diagnosis"},
+        {"code": "E11.65", "description": "Type 2 diabetes mellitus with hyperglycemia", "chapter": "Endocrine", "billable": true, "synonyms": ["type 2 diabetes mellitus with hyperglycemia", "diabetic hyperglycemia"], "concept_type": "diagnosis"},
+        {"code": "E10.9", "description": "Type 1 diabetes mellitus without complications", "chapter": "Endocrine", "billable": true, "synonyms": ["type 1 diabetes mellitus", "t1dm"], "concept_type": "diagnosis"},
+        {"code": "I10", "description": "Essential (primary) hypertension", "chapter": "Circulatory", "billable": true, "synonyms": ["essential hypertension", "primary hypertension", "hypertension", "htn"], "concept_type": "diagnosis"},
+        {"code": "I50.9", "description": "Heart failure, unspecified", "chapter": "Circulatory", "billable": true, "is_unspecified": true, "synonyms": ["heart failure", "congestive heart failure", "chf"], "concept_type": "diagnosis"},
+        {"code": "I50.32", "description": "Chronic diastolic (congestive) heart failure", "chapter": "Circulatory", "billable": true, "synonyms": ["chronic diastolic heart failure", "chronic diastolic congestive heart failure", "diastolic heart failure"], "concept_type": "diagnosis"},
+        {"code": "I25.10", "description": "Atherosclerotic heart disease of native coronary artery without angina pectoris", "chapter": "Circulatory", "billable": true, "synonyms": ["coronary artery disease", "atherosclerotic heart disease", "cad"], "concept_type": "diagnosis"},
+        {"code": "J18.9", "description": "Pneumonia, unspecified organism", "chapter": "Respiratory", "billable": true, "is_unspecified": true, "synonyms": ["pneumonia, unspecified organism", "community acquired pneumonia", "pneumonia"], "concept_type": "diagnosis"},
+        {"code": "J44.9", "description": "Chronic obstructive pulmonary disease, unspecified", "chapter": "Respiratory", "billable": true, "is_unspecified": true, "synonyms": ["chronic obstructive pulmonary disease", "copd"], "concept_type": "diagnosis", "excludes1": ["J44.1"]},
+        {"code": "J44.1", "description": "Chronic obstructive pulmonary disease with (acute) exacerbation", "chapter": "Respiratory", "billable": true, "synonyms": ["copd with acute exacerbation", "chronic obstructive pulmonary disease with acute exacerbation", "copd exacerbation"], "concept_type": "diagnosis"},
+        {"code": "J45.901", "description": "Unspecified asthma with (acute) exacerbation", "chapter": "Respiratory", "billable": true, "synonyms": ["asthma with acute exacerbation", "asthmatic exacerbation"], "concept_type": "diagnosis"},
+        {"code": "A41.9", "description": "Sepsis, unspecified organism", "chapter": "Infectious", "billable": true, "is_unspecified": true, "synonyms": ["sepsis, unspecified organism", "sepsis"], "concept_type": "diagnosis"},
+        {"code": "R65.21", "description": "Severe sepsis with septic shock", "chapter": "Symptoms", "billable": true, "is_manifestation": true, "synonyms": ["severe sepsis with septic shock", "septic shock"], "concept_type": "diagnosis"},
+        {"code": "R50.9", "description": "Fever, unspecified", "chapter": "Symptoms", "billable": true, "is_unspecified": true, "synonyms": ["fever"], "concept_type": "finding"},
+        {"code": "N18.30", "description": "Chronic kidney disease, stage 3 unspecified", "chapter": "Genitourinary", "billable": true, "is_unspecified": true, "synonyms": ["chronic kidney disease, stage 3 unspecified", "chronic kidney disease stage 3", "stage 3 chronic kidney disease", "ckd stage 3", "chronic kidney disease", "ckd"], "concept_type": "diagnosis"},
+        {"code": "N18.31", "description": "Chronic kidney disease, stage 3a", "chapter": "Genitourinary", "billable": true, "synonyms": ["chronic kidney disease stage 3a", "ckd stage 3a"], "concept_type": "diagnosis"},
+        {"code": "N18.32", "description": "Chronic kidney disease, stage 3b", "chapter": "Genitourinary", "billable": true, "synonyms": ["chronic kidney disease stage 3b", "ckd stage 3b"], "concept_type": "diagnosis"},
+        {"code": "S72.001A", "description": "Fracture of unspecified part of neck of right femur, initial encounter", "chapter": "Injury", "billable": true, "requires_laterality": true, "synonyms": ["fracture of neck of right femur", "right femur fracture", "right femoral neck fracture", "right hip fracture"], "concept_type": "diagnosis"},
+        {"code": "S72.002A", "description": "Fracture of unspecified part of neck of left femur, initial encounter", "chapter": "Injury", "billable": true, "requires_laterality": true, "synonyms": ["fracture of neck of left femur", "left femur fracture", "left femoral neck fracture", "left hip fracture"], "concept_type": "diagnosis"},
+        {"code": "S72.009A", "description": "Fracture of unspecified part of neck of unspecified femur, initial encounter", "chapter": "Injury", "billable": true, "requires_laterality": true, "is_unspecified": true, "synonyms": ["femur fracture", "femoral neck fracture", "hip fracture"], "concept_type": "diagnosis"},
+        {"code": "M17.11", "description": "Unilateral primary osteoarthritis, right knee", "chapter": "Musculoskeletal", "billable": true, "requires_laterality": true, "synonyms": ["right knee osteoarthritis", "osteoarthritis of right knee", "right knee oa"], "concept_type": "diagnosis"},
+        {"code": "M17.12", "description": "Unilateral primary osteoarthritis, left knee", "chapter": "Musculoskeletal", "billable": true, "requires_laterality": true, "synonyms": ["left knee osteoarthritis", "osteoarthritis of left knee", "left knee oa"], "concept_type": "diagnosis"},
+        {"code": "M17.10", "description": "Unilateral primary osteoarthritis, unspecified knee", "chapter": "Musculoskeletal", "billable": true, "requires_laterality": true, "is_unspecified": true, "synonyms": ["knee osteoarthritis", "osteoarthritis of knee"], "concept_type": "diagnosis"},
+        {"code": "G43.909", "description": "Migraine, unspecified, not intractable, without status migrainosus", "chapter": "Nervous", "billable": true, "is_unspecified": true, "synonyms": ["migraine, unspecified", "migraine"], "concept_type": "diagnosis"},
+        {"code": "G43.009", "description": "Migraine without aura, not intractable, without status migrainosus", "chapter": "Nervous", "billable": true, "synonyms": ["migraine without aura"], "concept_type": "diagnosis"},
+        {"code": "K21.9", "description": "Gastro-esophageal reflux disease without esophagitis", "chapter": "Digestive", "billable": true, "synonyms": ["gastroesophageal reflux disease", "gastro-esophageal reflux disease", "gerd"], "concept_type": "diagnosis"},
+        {"code": "D64.9", "description": "Anemia, unspecified", "chapter": "Blood", "billable": true, "is_unspecified": true, "synonyms": ["anemia", "anaemia"], "concept_type": "finding"},
+        {"code": "F41.9", "description": "Anxiety disorder, unspecified", "chapter": "Mental", "billable": true, "is_unspecified": true, "synonyms": ["anxiety disorder", "anxiety"], "concept_type": "diagnosis"}
+      ]
+    }
+  ]
+}

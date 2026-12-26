@@ -1,0 +1,1 @@
+# stdlib only offline; production adds qdrant-client + onnxruntime (docs/architecture.md)

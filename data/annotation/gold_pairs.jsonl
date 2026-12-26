@@ -1,0 +1,15 @@
+{"document_id": "gold-0001", "mention": "pneumonia, unspecified organism", "section": "discharge_dx", "code": "J18.9"}
+{"document_id": "gold-0001", "mention": "type 2 diabetes mellitus without complications", "section": "discharge_dx", "code": "E11.9"}
+{"document_id": "gold-0001", "mention": "essential hypertension", "section": "discharge_dx", "code": "I10"}
+{"document_id": "gold-0002", "mention": "type 2 diabetes mellitus with diabetic chronic kidney disease", "section": "discharge_dx", "code": "E11.22"}
+{"document_id": "gold-0002", "mention": "chronic kidney disease stage 3", "section": "discharge_dx", "code": "N18.30"}
+{"document_id": "gold-0002", "mention": "copd with acute exacerbation", "section": "discharge_dx", "code": "J44.1"}
+{"document_id": "gold-0003", "mention": "sepsis, unspecified organism", "section": "discharge_dx", "code": "A41.9"}
+{"document_id": "gold-0003", "mention": "severe sepsis with septic shock", "section": "discharge_dx", "code": "R65.21"}
+{"document_id": "gold-0004", "mention": "fracture of neck of right femur", "section": "discharge_dx", "code": "S72.001A"}
+{"document_id": "gold-0005", "mention": "migraine without aura", "section": "hpi", "code": "G43.009"}
+{"document_id": "gold-0006", "mention": "coronary artery disease", "section": "past_medical", "code": "I25.10"}
+{"document_id": "gold-0007", "mention": "gastroesophageal reflux disease", "section": "past_medical", "code": "K21.9"}
+{"document_id": "gold-0008", "mention": "chronic diastolic heart failure", "section": "hpi", "code": "I50.32"}
+{"document_id": "gold-0009", "mention": "anemia", "section": "hpi", "code": "D64.9"}
+{"document_id": "gold-0010", "mention": "right knee osteoarthritis", "section": "assessment_plan", "code": "M17.11"}
