@@ -1,0 +1,45 @@
+# Structural rules enforced by libs/clincode_domain (pure code, tested).
+# Adapted from Velayutham-S/Clincode config/coding_rules.yml, extended with
+# the M3 post-processing chain from prakashkmb12-afk/ClinCode
+# (docs/coding_rules.md) and the compliance weights from Shelf-Sense.
+
+principal_diagnosis:
+  required: true
+  must_be_present_on_admission: true
+
+laterality:
+  required_prefixes: ['S', 'T', 'M', 'H']  # injury, musculoskeletal, eye/ear
+  unspecified_suffixes: ['9']
+  severity: warning
+
+excludes1:
+  severity: error
+  description: Two codes in an Excludes1 pair can never be reported together
+
+excludes2:
+  severity: info
+  description: Both may be reported if both conditions are documented
+
+sequencing:
+  manifestation_codes_never_principal: true
+  severity: error
+
+unspecified_code_ratio:
+  max_ratio: 0.25
+  severity: warning
+
+# M3 post-processing order is fixed: modifiers -> specificity -> billability -> Excludes1.
+post_processing:
+  modifier_bonus_max: 0.05
+  prefer_specific_margin: 0.03
+  prefer_specific_penalty: 0.10
+  billability_hard_sort: true
+
+# Shelf-Sense-style weighted completeness score (must sum to 1.0).
+compliance_weights:
+  evidence: 0.45
+  specificity: 0.30
+  validity: 0.25
+
+# Only these assertion values may produce a code suggestion.
+codeable_assertions: ['present']

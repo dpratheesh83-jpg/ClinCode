@@ -1,0 +1,19 @@
+# Canonical section names and the surface forms seen in notes.
+# Adapted verbatim from Velayutham-S/Clincode (M1), extended with the
+# sections used by the prakashkmb12 M2 gold set (family history,
+# review of systems). ml/src/clincode_ml/sections.py mirrors these
+# defaults in code so the demo runs without a YAML dependency; this file
+# is the human-readable source of truth kept in sync by tests.
+
+chief_complaint: ['chief complaint', 'cc', 'presenting complaint']
+hpi: ['history of present illness', 'hpi']
+past_medical: ['past medical history', 'pmh', 'medical history']
+family_history: ['family history']
+review_of_systems: ['review of systems', 'ros']
+medications: ['medications', 'meds on admission', 'home medications']
+allergies: ['allergies', 'drug allergies']
+physical_exam: ['physical examination', 'physical exam', 'pe']
+assessment_plan: ['assessment and plan', 'a/p', 'impression and plan']
+hospital_course: ['hospital course', 'brief hospital course']
+discharge_dx: ['discharge diagnosis', 'discharge diagnoses', 'final diagnoses']
+procedures: ['procedures', 'operations performed']

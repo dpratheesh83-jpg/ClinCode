@@ -1,0 +1,1 @@
+# stdlib only — FastAPI/uvicorn variant is a drop-in swap (services/coder_api/src/main.py)
